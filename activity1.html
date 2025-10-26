@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .myh2{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 2em;
+            background-color: aqua;
+            width: 70%;
+            margin: auto;
+        }
+        .myp{
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 1.5em;
+            background-color: red;
+            color: aliceblue;
+            width: 70%;
+            margin: auto;
+            border-bottom: 3px solid black;
+            box-shadow: 2px 2px 3px blueviolet;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-3</title>
+</head>
+<body>
+
+    <h2 class="myh2">JavaScript String Methods</h2>
+    <p class="myp">Basic Methods</p>
+    <br><br>
+
+    <script>
+            var str1 = "My name is Anubhav Lal";
+            document.write(str.toUpperCase());
+            document.write("<br>");
+            document.write(str.toLowerCase());
+            document.write("<br>");
+            document.write(str.startsWith("M"))
+            document.write("<br>")
+
+            //Test Method -> returns True or False
+            var str2 = "I learnt about Methods";
+            var patt = new RegExp("about")
+            var res = patt.test(str2);
+            document.write(res);
+
+    </script>
+
+</body>
+</html>
